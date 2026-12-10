@@ -1,0 +1,34 @@
+{
+  "item": {
+    "id": "979808745100",
+    "restype": "quick_app",
+    "name": "探索 for S5",
+    "description": "Xiaomi Wacth 6 官方表盘「探索」移植 for S5",
+    "preview": [
+      "media/market-preview.png",
+      "media/style_2_static.png",
+      "media/style_3_static.png"
+    ],
+    "icon": "media/Frame 445.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "hrsthrt74",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmws5": {
+      "version": "1.0.0",
+      "file_name": "downloads/resource.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "unlisted": {
+      "mode": "searchable"
+    }
+  }
+}
